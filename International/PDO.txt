@@ -1,0 +1,39 @@
+Philippine Debate Open (PDO)
+	PDO 2024
+		R1
+			THBT donor admissions should be abolished
+				Donor admission grants preferential treatment to children of significant donors.
+			THP professors to be tenured instead of contractual
+			THR the increased usage of generative AI in tertiary education
+		R2
+			THW ban the advertisement of sports betting
+			THBT artistic sports should heavily prioritize technical elements
+			THBT professional sports leagues should disqualify players with past bullying history
+		R3
+			THW give sectoral representatives veto power over agency appointees
+			THBT intelligence agencies do more harm than good
+			THBT post-colonial states should establish identities continuing their colonial legacy
+		R4
+			In conservative societies, THBT the feminist movement should emphasize commonalities between men and women
+			THBT the feminist movement should celebrate women's pornography consumption and creation
+			TH, as the feminist movement, would aggressively encourage women in male-dominated fields
+		Pre-QF
+			THBT states should heavily prioritize lethal autonomous weapons development
+				Lethal autonomous weapons (LAWs) are weapons systems that can independently select and engage targets.
+			THBT South Korea should abolish mandatory conscription
+			In weak democracies, THS military coups against corrupt leaders
+		SF
+			THW ban dividend signaling in developing countries
+				Dividend signaling involves attracting investors through dividend promises.
+			THBT SMEs should adopt crown jewel defense over golden parachutes as anti-takeover strategies
+			THBT developing countries should enforce closed shop agreements
+				Closed shop agreements require union membership as a condition of employment.
+		GF
+			THP a world with an intervening god belief
+				An intervening god actively influences worldly events. A non-intervening god does not.
+			In multireligious societies, THW adopt benevolent neutrality over irreligion
+			TH, as a farmer, would refuse the messiah role
+		Novice GF
+			THR mass tourism in world heritage sites
+			TH, as a rising director, would remake a prestigious film rather than do original work
+			THP stories with clear good and bad distinctions over morally complex characters

@@ -1,4 +1,60 @@
 Oxford IV
+	Oxford IV 2024
+		R1
+			TH, as a Heterosexual Woman in a Western Liberal Democracy, would choose not to have children
+		R2
+			THBT the new BJP-led coalition government is in the interests of India
+				In 2024, the BJP shifted from holding a majority to relying on a coalition government.
+		R3
+			THBT developed countries should adopt a generalist education system rather than a specialist education system
+				A generalist system provides broad, interdisciplinary education. A specialist system focuses on in-depth expertise in a particular field.
+		R4
+			THS the introduction of the constitutional review assembly in the USA
+				A constitutional review assembly would consist of 200 randomly selected people who, by a two-thirds majority, could amend the constitution. It would meet every 25 years.
+		R5
+			THBT developing countries should prioritise service-led economic growth over manufacturing-led economic growth
+		QF
+			THO the increased presence of victimhood culture
+				Victimhood culture refers to a mindset of perceiving oneself as a victim and emphasising oppression.
+		SF
+			THBT it is in the interests of the EU to abandon the aim of 'Ever Closer Union'
+				'Ever Closer Union' refers to the EU's commitment to deeper economic, political, and social integration.
+		Novice GF
+			THP the Nightwatchman state to a semi-autocratic state which provides basic public services
+				A Nightwatchman state provides only military, police, and courts.
+		ESL GF
+			THO the end of the Golden Age of Globalisation
+				The Golden Age of Globalisation refers to the period of increased interconnectedness through free trade, foreign direct investment, and migration.
+		GF
+			THBT the majority of Western citizens will not get into secular heaven
+				Secular heaven is a hypothetical afterlife with an omnipotent assessor who judges individuals based on their actions, consequences, and intentions.
+	Oxford IV 2023
+		R1
+			THS Ukraine's assassination program
+				Ukraine has used targeted killings since the 2022 invasion, including against alleged collaborators and Russian-backed officials.
+		R2
+			THR the Left's tactic of strong anti-police rhetoric
+		R3
+			THO the Purdue Pharma settlement agreement
+				The 2023 settlement with opioid epidemic victims included provisions shielding the Sackler family from further civil lawsuits.
+		R4
+			THR the norm of association between sex and romantic love
+		R5
+			THBT Israel should allow members of the Jewish diaspora to vote in elections
+		Novice GF
+			THO the narrative that human progress is inevitable
+		ESL SF
+			THW ban cryptocurrency
+		QF
+			THO the use of Pink Glasses technology
+				Pink Glasses are eyewear that blocks images triggering negative emotions, such as certain advertisements, art, or images of homelessness. They are affordable and widely accessible.
+		ESL GF
+			THO libertarianism
+				Libertarianism is a political philosophy that advocates for limited government control, maximizing autonomy and individual liberties while minimizing state involvement.
+		SF
+			THBT China should pursue aggressive economic stimulus policies
+		GF
+			THBT a second Donald Trump presidency is in the interests of the people of the United States of America
 	Oxford IV 2022
 		R1
 			THW require all public primary and secondary schools to have significant quotas for all major ethnicites in their region

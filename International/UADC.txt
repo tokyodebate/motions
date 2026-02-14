@@ -1,4 +1,128 @@
 United Asia Debating Championship (UADC)
+	Guangzhou UADC 2025
+		R1
+			THP the university-governance system over the researcher-governance system within universities
+			THW mandate real-term funding cuts for tertiary education programmes whose graduates have below-median tax contributions five years after graduation
+			TH, as parents of an academically gifted child, would choose not to grade-skip their child at any grade level
+		R2
+			THW ban the use of classified intelligence as a basis to justify the denial or delay of habeas corpus proceedings
+			THO litigation finance in class action lawsuits
+				Litigation finance involves outside investors funding legal claims in exchange for a share of proceeds.
+			THW disallow district-level courts from issuing nationwide injunctions in the United States of America
+		R3
+			THR the decline of Franchise Loyalty in professional team sports
+				Franchise Loyalty refers to players prioritizing extended tenure with the same team.
+			THP a single-league playoff system over the East-West conference model in the NBA
+			THP a world where only one dominant boxing promotion company exists
+		R4
+			THBT Pakistan should offer the Baloch insurgents full amnesty in exchange for permanently surrendering arms
+			THBT Dissanayake's Government should return land previously acquired by the Sri Lankan Military after 2009 to native Tamils
+			THP the sequencing-first model as opposed to the elections-first model of post-colonial democratisation in South Asia
+		R5
+			THO all scientific research efforts to genetically engineer endangered species
+			TH, as the vegan movement, would reject partnerships with lab-grown meat companies in favor of whole-food plant-based systems
+			THBT the human obligation to alleviate suffering extends equally to wild animals as it does to pets
+		R6
+			THW criminalise all cultural practices that obligate women to renounce their inheritance rights
+			THO the portrayal of abortion as "without consequence" within feminist spaces
+			THBT the Japanese feminist movement should support the criminalization of Enjo kosai
+				Enjo kosai refers to transactional relationships between older men and young women.
+		R7
+			THO the European Union's recent anti-trust crackdown on the US Big Tech Giants
+				Under the Digital Markets Act, violations can result in fines of up to 10% of global revenue.
+			THBT all private spaceflight companies should prioritize consolidating existing exploration efforts on already-explored celestial bodies versus unexplored ones
+			THBT Indonesia should make foreign access to nickel and rare earth minerals conditional on joint green technology development
+		R8
+			THS parents intervening in subtle social conflicts among children in primary school
+				Subtle social conflicts refer to non-physical, emotionally ambiguous interactions.
+			In multicultural societies, THBT first-generation immigrant parents should instill home-country values in their children, even if contradicting liberal norms
+			THP a world where time-bound family formations is the norm (e.g. 25-year co-parenting contracts)
+		OF
+			THO the medicalization of gender dysphoria among the queer community
+			THBT queer advocacy groups should prioritize non-state-dependent relationships over state-recognized unions
+			TH, as the South Korean LGBTQIA+ movement, would significantly prioritize provinces outside Seoul in advocacy
+		QF
+			THBT Egypt should accept all refugees fleeing from Gaza
+			THBT it is in the interest of South Africa to rescind the Expropriation Act
+			THBT the TPLF should have actively attempted to establish internal power sharing before signing the Pretoria Agreement
+		SF
+			THO the Grab-GoTo Merger
+				Grab-GoTo refers to the merger of Southeast Asian ride-hailing and technology companies.
+			THW require the GPIF to significantly increase investments in domestic private equity and venture capital funds
+				The GPIF (Government Pension Investment Fund) is Japan's primary public pension fund, managing over 220 trillion yen.
+			THS the consolidation of fragmented agricultural land holdings through state-directed agrarian restructuring in the Mekong Delta
+		GF
+			In ethnically-diverse states that have recently decolonised, THBT national militaries should dismantle residual colonial military structures that prioritise selective ethnic recruitment
+			TH, as a recently installed dictatorship, would not employ the divide-and-rule coup-proofing strategy
+			In states facing armed insurgencies, THS the deployment of Private Military and Security Contractors at all critical resource extraction sites in exchange for joint control
+		EFL GF
+			THP a world where the two-kingdoms doctrine was the dominant Christian worldview
+				The two-kingdoms doctrine advocates a separation of divine authority and earthly authority.
+			THP a world where all major religions did not obligate followers to go on religious pilgrimages
+			TH, as a sectarian minority leader in an authoritarian Islamic state, would actively encourage followers to conceal their religious identity
+	Malaysia UADC 2024
+		R1
+			THS Bukele's plan to tackle gang violence in El Salvador
+				Nayib Bukele declared a state of exception granting extra-judicial powers, resulting in over 75,000 detained.
+			THW allow private prisons to train prisoners in exchange for a percentage of that prisoner's income after release
+			THW ban plea bargains
+		R2
+			THBT conservationists should prioritize de-extinction technologies over conserving existing species
+				De-extinction involves creating organisms that closely resemble extinct species through genetic engineering.
+			THW ban oil companies from prospecting new oil sources
+			THBT indigenous groups should not face punishment for vigilante justice against poaching and logging on their lands
+		R3
+			THBT Ukraine should remove its restrictions on men of fighting age leaving the country
+			TH, as a terrorist organization, would prioritize sporadic lone wolf attacks over large-scale attacks
+			THR the rise of dark tourism
+				Dark tourism refers to tourism to places associated with death and tragedy.
+		R4
+			THBT it is in the interest of English football to find Manchester City guilty of 115 counts of financial fraud
+			THP smaller, competitive tournaments over larger inclusive ones
+			THW ban national sports scholarships that grant citizenship to foreign athletes for national representation
+		R5
+			THW revise history curricula to emphasize reproductive labour
+				Reproductive labour refers to the work required to sustain human life, such as childcare, domestic work, and eldercare.
+			In states where abortions are legal, THW allow the biological father to opt out of parental responsibilities within a certain timeframe
+			THS the increasing academisation of the feminist movement
+		R6
+			THBT public hospitals should use capitation instead of fee-for-service payment models
+			In post-conflict states, THBT public housing should forcibly integrate different ethnicities and religions
+			THBT governments should subsidize companies implementing shushin koyo (Japanese lifetime employment system)
+		R7
+			THBT stringent regulations on Macau's casino industry would do more harm than good
+			THBT the criminal conviction of Donald Trump does more harm than good to the USA
+			THBT the demonisation of colonisation in post-colonial states has done more harm than good
+		R8
+			THBT the Democratic Party should adopt a tougher stance against Israel
+			THW ban political parties and require all candidates to run as independents
+			THBT Selangor should have continued seeking UNESCO recognition for Chinese new villages
+				Chinese new villages were created during the Malayan Emergency as de facto concentration camps to isolate Chinese communities from communist insurgents.
+		OF
+			TH, as the 14th Dalai Lama, would publicly declare there will be no 15th Dalai Lama
+			THS the rise of the New Atheism movement
+			TH, as a religious leader, would destroy a test that could verify the authenticity of sacred artifacts
+		QF
+			THS the Speak Mandarin Campaign in Singapore
+			THS media embracing Cosmicism
+				Cosmicism is a philosophy that humanity is insignificant in the cosmos.
+			THBT young artists from global-language variant countries should aggressively prioritize producing art in their variant languages
+		SF
+			THR the Arab Spring
+			With hindsight, THBT NATO should have been abolished after the collapse of the USSR
+			TH, as Kim Jong-Un, would actively attempt to end the Korean War peacefully
+		GF
+			THO Kink at Pride
+			THBT the LGBTQ+ movement should abandon individual labels in favour of a unified "Queer" identity
+			TH, as the transgender rights movement, would deemphasize the importance of cis-passing
+		EFL SF
+			THBT rapid advancement of AI will worsen inequality
+			THW centralize all space exploration under a single international body
+			THP a world where social networking services were closed-type from the start
+		EFL GF
+			THP a world with an innate sense for micromarriages
+			THS significant state investment in moral bioenhancement technology
+			THP being born in a world where the state assigns professions via machine assessment
 	Malaysia UADC 2023
 		R1
 			THP that schools in developing countries focus substantially on teaching pre-colonial history rather than the anti-colonial resistance in history classes

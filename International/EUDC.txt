@@ -1,4 +1,45 @@
 European Universities Debating Championships
+	Copenhagen European Universities Debating Championships 2025
+		R1
+			THO the widespread belief that people who have committed violent crimes are inherently irredeemable
+		R2
+			THBT Denmark should aggressively intervene in the private sector in order to reduce dependence on Novo Nordisk
+				Novo Nordisk is a Danish pharmaceutical company that represents approximately 20% of Denmark's stock market capitalisation, known globally for producing Ozempic.
+		R3
+			THP a world in which a more optimistic set of artists rose to prominence after World War I rather than the Lost Generation
+				The Lost Generation refers to writers and artists such as Hemingway, Woolf, F. Scott Fitzgerald, Edvard Munch, and Otto Dix, whose works are characterised by themes of disillusionment, defeatism, and uncertainty.
+		R4
+			THO the narrative that doctors know best
+		R5
+			THP a world in which all football clubs follow the regional recruitment model
+				The regional recruitment model limits player signings to those born in or originating from the club's region, as practiced by Athletic Bilbao.
+		R6
+			THBT the CDU should heavily prioritise libertarianism rather than heavily prioritising paternalism
+				Libertarianism emphasises individual liberty and minimal state intervention. Paternalism supports state guidance and intervention in citizens' lives.
+		R7
+			THP a world where the LGBTQ+ movement pursued the liberationist approach rather than the assimilationist approach
+				The assimilationist approach emphasised equality within existing institutions (e.g. marriage, military service). The liberationist approach opposed restrictive institutions and sought to fundamentally reshape societal norms.
+		R8
+			TH predicts that in 10 years the majority of the world's population will consider the creation of generative AI to have been a mistake
+		R9
+			THR the decline in Western military interventions following the 2003 Iraq War
+		POF
+			THS European universities limiting freedom of speech among their staff and students
+		QF
+			THP a world where religious closeness is dominant, as opposed to a world where religious distance is dominant
+				Religious closeness holds that God is everywhere and accessible at all times. Religious distance holds that God is distant and can only be accessed through specific religious practice and ritual.
+		SF
+			THBT the United Nations should establish an international criminal tribunal for the events of the Syrian Civil War
+		GF
+			THBT capitalism enhances our sense of meaning in life
+		ESL QF
+			THO the expectation that a person must "grow up"
+		ESL SF
+			THBT the World Bank should lend African development loans in ADR
+				ADR (African Drawing Rights) is a currency basket composed of: 40% South African Rand, 25% Egyptian Pound, 15% Nigerian Naira, 10% Central African CFA Franc, and 10% West African CFA Franc.
+		ESL GF
+			THBT humanity should implement the Prime Directive
+				The Prime Directive mandates non-intervention with less-developed civilizations regarding technology, knowledge, or governance.
 	Glasgow European Universities Debating Championships 2024
 		R1
 			THO the depiction of tragedies through comedy e.g. Life is Beautiful, Jojo Rabbit, The Great Dictator, Good Morning Vietnam

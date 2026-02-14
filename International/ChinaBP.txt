@@ -1,4 +1,29 @@
 China BP
+	NHSDLC BP Open 2024
+		R1
+			THR the decline in the valorization of traditionally masculine virtues
+		R2
+			TH hopes for a future in which artificial intelligence replaces all human jobs
+		R3
+			THBT East Asian nations with an aging population should focus on pro-family policies over immigration reform
+		R4
+			THO the prevalence of cynicism in fiction
+				Cynicism in fiction includes protagonists making evil choices, portrayal of idealistic characters as naive, subverting tropes, and sad endings.
+		R5
+			TH, as an average individual, would prioritize local over global acts of charity
+		POF
+			THP RTS games to MOBA games
+				RTS (real-time strategy) games involve managing resources and armies in real time. MOBA (multiplayer online battle arena) games feature team-based competitive play with individual heroes.
+		SF
+			THBT the EU should prioritize preemptive over reactive methods in fighting Islamic terrorism
+				Preemptive methods include immigration laws and surveillance. Reactive methods include deportation and post-incident responses.
+		GF
+			THBT soldiers should adhere to the Bhagavad Gita
+				The Bhagavad Gita is a Hindu scripture from the 2nd century BCE in which Krishna teaches warrior-prince Arjuna about duty and detachment from emotion.
+		Novice SF
+			THP RTS games to MOBA games
+		Novice GF
+			THS religions characterizing human nature as evil
 	China BP 2019
 		R1
 			THW require companies to place images of animal suffering on all meat products.
