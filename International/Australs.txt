@@ -1,4 +1,85 @@
 Australasian Intervarsity Debating Championships
+	Jakarta Australs 2024
+		R1
+			Sports clubs should adopt a blanket "no fault stand-down" policy, automatically suspending players charged with serious crimes pending the outcome of their trial
+				Balance $stats 4, 3, 29
+			TH, as a reigning F2 champion with no promised F1 seat, would choose to race in a different series over taking an F1 reserve seat
+				Balance $stats 6, 7, 29
+			THO the use of video refereeing to make on-field decisions
+				Balance $stats 5, 4, 29
+		R2
+			THO the establishment of "prohibited art" museums that display censored or banned artworks
+				Balance $stats 8, 8, 29
+			THBT artists should always refuse requests to do unpaid work
+				Balance $stats 5, 8, 29
+			TH, as an artist, would prioritise making our art comprehensible to audiences, at the expense of authentic self-expression
+				Balance $stats 0, 0, 29
+		R3
+			THBT China should require shadow banks to obtain formal bank licenses to continue operating
+				Balance $stats 2, 7, 29
+			THO risk retention requirements for financial institutions
+				Balance $stats 3, 4, 29
+			THBT the US should abolish state-by-state incorporation and have businesses incorporated at the federal level
+				Balance $stats 2, 11, 29
+		R4
+			THBT the Philippines should disallow split-ticket voting for separate presidential and vice-presidential elections
+				Balance $stats 3, 3, 29
+			THBT military leaders should be directly elected by citizens
+				Balance $stats 2, 16, 29
+			In the aftermath of the repeal of Section 377A, the LGBTQ+ movement in Singapore should actively prioritise fighting for reforms that impact the Trans community, at the exclusion of fighting for gay marriage
+				Balance $stats 3, 2, 29
+		R5
+			THR the rise of open-audition programs in the K-Pop industry
+				Balance $stats 4, 6, 29
+			THR the cooption of indigenous and minority languages, art and culture for fantasy and sci-fi worldbuilding
+				Balance $stats 1, 5, 29
+			THO the portrayal of vengeance in media as morally justified (e.g. John Wick, Kill Bill, Taken)
+				Balance $stats 7, 6, 29
+		R6
+			THW ban personalised pricing based on consumer data
+				Balance $stats 7, 4, 29
+			THBT regulators should be granted divestiture powers to force company asset sales
+				Balance $stats 3, 6, 29
+			THW break up the three big chocolate traders controlling the cocoa market (Barry Callebaut, Cargill, Olam)
+				Balance $stats 1, 8, 29
+		R7
+			THBT the EU should give all legislative power to a single body
+				Balance $stats 0, 6, 29
+			THO Ukraine expanding military operations into Sudan and Syria
+				Balance $stats 8, 8, 29
+			THO the attempts of civil organisations in South Korea to inform North Korean citizens about their regime's wrongdoings
+				Balance $stats 6, 5, 29
+		R8
+			In states with a low fertility rate, THP policies with a familising effect rather than a de-familising effect
+				Balance $stats 5, 6, 29
+			In cities facing housing crises, THW remove all heritage protections in building codes
+				Balance $stats 2, 8, 29
+			THBT renters of public housing should be allowed to purchase that housing at a discounted rate
+				Balance $stats 3, 7, 29
+		OF
+			THS Indonesia's revision of their green investment rulebook, categorizing coal-fired nickel plants as green investments
+			THBT governments should enter into offtake agreements with emerging manufacturers of green energy technology
+			THS the proposed expansion of the public interest test for UK foreign takeovers
+		QF
+			THBT Maori should pursue redress for colonisation through novel legal claims rather than through the Waitangi Tribunal
+			THS funding orders in class action litigation
+			THW not grant legal protections to the wishes of the dead
+		SF
+			THS Microsoft's investment into OpenAI
+			THS a requirement for US state medical boards to be made up of a majority of non-doctors
+			THP all human genome editing experiments to be approved by the WHO rather than domestic regulatory bodies
+		GF
+			THO countries adopting "pull-back" measures to respond to the influx of irregular migrants
+			THO Australia's 501 policy regarding visa cancellation on character grounds
+			THBT the South Korean government should redirect resources currently used to help Koryo-in settle in their respective countries of residence, to efforts to resettle them in South Korea
+		ESL GF
+			THR the influence of the Filipino Catholic Church in the People Power Revolution
+			In multireligious states, THBT schools should teach integrated religious education instead of separated religious education
+			THR self-denial in religion (e.g. celibacy, fasting, giving up material or sensory pleasures)
+		EFL GF
+			THBT it is in China's interests to abandon the CPEC project
+			THW discontinue the Jakarta capital city relocation project to Nusantara
+			THBT the National Semiconductor Strategy is in the interests of Malaysia
 	Krabi Australs 2023
 		R1
 			That it is in the best interest of (Formula One) to continue pursuing aggressive commercial expansion even at the expense of sporting integrity

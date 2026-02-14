@@ -1,0 +1,24 @@
+ECO
+	ECO 2024
+		R1
+			THO the EU emphasising political reforms over economic reforms for member candidates
+		R3
+			THBT schools should prioritise fostering internal motivation rather than compliance to external motivations
+				Internal motivation includes autonomous learning and curiosity. External motivations include grades and exams.
+		R4
+			THP a future where generative AI is developed and implemented in significantly more fields
+				Currently generative AI is used in text, code, images, and sound. Potential new fields include architecture, pharmaceuticals, and scientific research.
+		R6
+			THO the stigmatisation of 'neediness' in interpersonal relationships
+		QF
+			THW mandate consumption of The Elixir of Truth during criminal trials
+				The Elixir of Truth prevents deception and compels truth-telling. It is non-invasive, lasts 2 hours, and has no side effects.
+		SF
+			THBT labour unions in public service should engage in Italian strikes rather than conventional strikes
+				An Italian strike involves only working contracted hours strictly by the book. A conventional strike involves halting all work.
+		GF
+			THBT living in a world where the majority would switch the track is preferable to one where the majority would not
+				This debate is based on the trolley problem thought experiment.
+		Novice GF
+			TH, as the doctor, would abandon RMS Titanic to board the last lifeboat
+				It is 1912 on RMS Titanic. You are a doctor treating an injured child. You are offered the last spot on a lifeboat.

@@ -752,7 +752,7 @@
         "id": "Australs",
         "name": "Australasian Intervarsity Debating Championships",
         "short": "Australs",
-        "latest": 2023,
+        "latest": 2024,
         "tag": [
             "Australasian",
             "open",
@@ -791,7 +791,7 @@
         "id": "ChinaBP",
         "name": "China BP",
         "short": "",
-        "latest": 2019,
+        "latest": 2024,
         "tag": [
             "BP",
             "open",
@@ -897,7 +897,7 @@
         "id": "EUDC",
         "name": "European Universities Debating Championships",
         "short": "EUDC",
-        "latest": 2024,
+        "latest": 2025,
         "tag": [
             "BP",
             "open",
@@ -949,7 +949,7 @@
         "id": "HWSRoundRobin",
         "name": "HWS Round Robin",
         "short": "",
-        "latest": 2024,
+        "latest": 2025,
         "tag": [
             "BP",
             "open",
@@ -1249,7 +1249,7 @@
         "id": "OxfordIV",
         "name": "Oxford IV",
         "short": "",
-        "latest": 2022,
+        "latest": 2024,
         "tag": [
             "BP",
             "open",
@@ -1420,7 +1420,7 @@
         "id": "UADC",
         "name": "United Asia Debating Championship",
         "short": "UADC",
-        "latest": 2023,
+        "latest": 2025,
         "tag": [
             "Asian",
             "open",
@@ -1485,7 +1485,7 @@
         "id": "WSDC",
         "name": "World Schools Debating Championships",
         "short": "WSDC",
-        "latest": 2021,
+        "latest": 2025,
         "tag": [
             "Asian",
             "schools",
@@ -1591,5 +1591,53 @@
             "region:Europe"
         ],
         "url": "International/SophiaOnline.txt"
+    },
+    {
+        "id": "YaleIV",
+        "name": "Yale IV",
+        "short": "",
+        "latest": 2024,
+        "tag": [
+            "BP",
+            "open",
+            "region:America"
+        ],
+        "url": "International/YaleIV.txt"
+    },
+    {
+        "id": "ECO",
+        "name": "ECO",
+        "short": "",
+        "latest": 2024,
+        "tag": [
+            "BP",
+            "open",
+            "region:Europe"
+        ],
+        "url": "International/ECO.txt"
+    },
+    {
+        "id": "SDO",
+        "name": "Singapore Debate Open",
+        "short": "SDO",
+        "latest": 2024,
+        "tag": [
+            "BP",
+            "open",
+            "region:Asia"
+        ],
+        "url": "International/SDO.txt"
+    },
+    {
+        "id": "PDO",
+        "name": "Philippine Debate Open",
+        "short": "PDO",
+        "latest": 2024,
+        "tag": [
+            "Asian",
+            "open",
+            "region:Asia"
+        ],
+        "url": "International/PDO.txt"
     }
 ]

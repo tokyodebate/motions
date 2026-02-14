@@ -62,6 +62,75 @@ Cambridge IV
 				OO $stats 0, 1
 				CG $stats 1, 0
 				CO $stats 0, 1
+	Cambridge IV 2024
+		R1
+			THW prohibit elected officials from pursuing defamation lawsuits against media organisations
+		R2
+			THW legalise paternity tests in France
+				France has banned paternity tests since 1994. Unauthorized testing can result in up to one year of prison and a EUR 15,000 fine.
+		R3
+			THP a world where archaeological artifacts were primarily displayed in their original sites of discovery
+		R4
+			THP a collegiate model of university governance over a centralised model
+				A collegiate model features semi-autonomous colleges within a university. A centralised model has a single central administration.
+		R5
+			THW mandate the inclusion of 'right to regulate' clauses in all ISDS provisions
+				ISDS (Investor-State Dispute Settlement) allows foreign investors to bypass local courts. 'Right to regulate' clauses protect state sovereignty for health, environment, and labour regulation.
+		QF
+			THBT the interim government of Bangladesh should ban the Awami League and preclude its previous leaders from running for office
+		Novice GF
+			THO the narrative that 'everyone has their own truth'
+		SF
+			THBT feminist groups should refrain from claiming that women who oppose feminism are operating under false consciousness
+		ESL GF
+			TH, as a young adult in a developed East Asian country, would embrace Bai Lan
+				Bai Lan ("let it rot") refers to opting out of societal competition and conventional success metrics.
+		GF
+			THBT it is in the UK's interest to immediately commence the process of rejoining the EU
+	Cambridge IV 2023
+		R1
+			THS people adopting an indifferent approach to news
+				An "indifferent approach" refers to choosing to stop following news and avoiding political or social discussions.
+		R2
+			THS the use of the Ludovico Treatment for violent prisoners
+				The Ludovico Treatment forces an aversion to violence and intense stimuli. The application is irreversible.
+		R3
+			THO the use of nostalgia in political campaigning
+		R4
+			THW continue to keep his identity a secret
+				You are a journalist who has discovered a presumed-dead war criminal now living peacefully under a new identity.
+		R5
+			THW break up banks considered 'Too Big to Fail'
+		ESL GF
+			THP a world where people do not strive to leave behind a legacy
+		SF
+			THBT it is in the best interest of Arab states to sever ties with the Israeli government
+		GF
+			THP a world where religions adopted the concept of 'God's light'
+				Under the concept of 'God's light', God bestows faith upon individuals. Those who are non-believers simply lack faith rather than actively straying from God.
+	Cambridge IV 2022
+		R1
+			THBT the mainstream media should have covered the Hunter Biden emails
+		R2
+			THS the antiwork movement
+				The antiwork movement advocates for minimal work effort and questions the centrality of work in life.
+		R3
+			THBT Xi Jinping's consolidation of power is in the interest of the Chinese people
+		R4
+			THBT the general approach of environmentally conscious large investors should be to sell their stakes in environmentally damaging companies rather than engage in shareholder activism
+		R5
+			THS Elon Musk's purchase of Twitter
+		ESL SF
+			THBT international pro-democracy organisations should provide material support to feminist groups that aim to challenge non-democratic regimes
+		ESL GF
+			THP a world with rational egoism as the dominant outlook on life
+				Rational egoism holds that it is always rational to act in one's own self-interest.
+		QF
+			THBT majority liberal supreme courts should actively misinterpret constitutions in order to advance progressive rights
+		SF
+			THBT advanced economies should focus on rapid increases in growth, even at the expense of significantly higher rates of inequality
+		GF
+			THS Iran's extension of the Sharia principle of 'an eye for an eye' to the victims of acid attacks
 	Cambridge IV 2021
 		R1
 			THBT the trend towards the institutionalization of art has done more harm than good

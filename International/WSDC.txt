@@ -1,4 +1,61 @@
 World Schools Debating Championships (WSDC)
+	Panama WSDC 2025
+		R1
+			THBT Panama should replace the US dollar with its own independent currency
+		R2
+			THBT courts should not defer to administrative agencies in statutory interpretation
+		R3
+			THO the prominence of celebrity conflict in pop culture
+		R4
+			THS European countries gradually withdrawing from NATO and establishing an independent military presence
+		R5
+			THS the Holy See recognizing the underground Catholic Church in China, rather than the government-sanctioned church
+		R6
+			THBT sports leagues should fund "loyalty bonuses" for accomplished professional athletes who remain with their team for more than 5 years
+		R7
+			THBT the International Seabed Authority should immediately legalize deep sea mining for rare earth minerals
+		R8
+			In countries experiencing democratic backsliding, THBT civil society groups should shift their advocacy from substantive policy goals to critiquing violations of democratic norms
+		PDO
+			THW allow employees to contractually agree with their employer to delay or forgo having children during their employment
+		OF
+			THP public interest models to venture-backed models in the development of educational technology for primary and secondary education
+		QF
+			THO the creation of nation-states founded on the basis of a shared ethnic or religious identity as a response to group-based persecution or conflict
+		SF
+			THS the Second Wave of the Pink Tide
+		GF
+			THP a world with a strong belief in seriti
+	Belgrade WSDC 2024
+		R1
+			THS strict state secularism in Western Liberal Democracies
+				Strict state secularism involves prohibiting religious symbols in public spaces, not funding religious schools, and maintaining no official state religion.
+		R2
+			THP a world where Truth and Reconciliation Commissions dealt with the Yugoslav Wars rather than the ICTY
+		R3
+			THW ban sports betting
+		R4
+			THBT New Age wellness culture has done more harm than good
+				New Age wellness culture includes practices such as meditation, mindfulness, alternative medicine, healing crystals, and self-help.
+		R5
+			THBT major tourist destinations should significantly limit the number of tourists
+		R6
+			THW introduce a basic income for all artists rather than offering fellowships and grants
+		R7
+			THS France's exit from West Africa
+		R8
+			THO attempts by the feminist movement to redefine traditionally feminine roles as empowering
+		PDO
+			THW put an upper age limit of 60 for individuals running for political office
+		OF
+			THR the narrative that money cannot buy happiness
+		QF
+			TH, as Serbia, would develop closer ties with China at the expense of EU ties
+		SF
+			THW allow violent offenders to opt into Pavlovian conditioning as a substitution for prison time
+				Pavlovian conditioning in this context refers to an irreversible treatment that causes severe nausea when committing or contemplating violence.
+		GF
+			THR the glorification of champions
 	Vietnam WSDC 2023
 		R1
 			THBT the World Bank Group should adopt a one-country-one-vote system

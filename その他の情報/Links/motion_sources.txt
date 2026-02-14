@@ -1,0 +1,119 @@
+Debate Motion Sources - URL Reference for Fact-Checking
+Last Updated: 2026-02-14
+
+This file records the source URLs used to verify and collect debate motions.
+Each entry lists the tournament, year, and the URL where the motions were found.
+
+========================================
+WORLD / INTERNATIONAL TOURNAMENTS
+========================================
+
+WUDC (World Universities Debating Championship)
+	2025 (Panama)	https://wudc2025.calicotab.com/open/motions/
+	2024 (Vietnam)	https://wudc2024.calicotab.com/wudc/motions/
+
+EUDC (European Universities Debating Championship)
+	2025 (Copenhagen)	https://eudc2025.calicotab.com/_/motions/
+	2024 (Glasgow)	https://eudc2024.calicotab.com/_/motions/
+
+Australs (Australasian Intervarsity Debating Championship)
+	2024 (Jakarta)	https://edudrift.calicotab.com/australs2024/motions/
+
+WSDC (World Schools Debating Championship)
+	2025 (Panama)	https://wsdc2025.calicotab.com/_/motions/
+	2024 (Belgrade)	https://wsdc2024.calicotab.com/wsdc2024/motions/
+	Additional ref	https://idebate.net/debate-motions-for-wsdc-2024~b3832/
+
+UADC (United Asian Debating Championship)
+	2025 (Guangzhou)	https://edudrift.calicotab.com/uadc2025/motions/
+	2024 (Malaysia)	https://uadc2024.au-tab.app/uadc2024/motions/
+
+========================================
+MAJOR IVs (INVITATIONAL TOURNAMENTS)
+========================================
+
+Oxford IV
+	2024	https://oxiv2024.calicotab.com/_/motions/
+	2023	https://oxfordiv2023.calicotab.com/_/motions/
+
+Cambridge IV
+	2024	https://cambridge2024.calicotab.com/cambridgeiv2024/motions/
+	2023	https://cambridgeiv2023.calicotab.com/_/motions/
+	2022	https://cambridgeivfinal.calicotab.com/2022/motions/
+
+Yale IV
+	2024	https://yaleiv2024.calicotab.com/_/motions/
+
+Princeton IV
+	2025	https://princetoniv2025.calicotab.com/princetoniv25/motions/
+
+HWS Round Robin
+	2025	https://hwsrr2025.calicotab.com/_/
+	2024	https://hwsrr2024.calicotab.com/hwsrr2024/motions/
+
+ECO
+	2024	https://argument.calicotab.com/ECO2024/motions/
+
+========================================
+ASIAN TOURNAMENTS
+========================================
+
+ABP (Asian British Parliamentary)
+	2024 (Krabi)	https://edudrift.calicotab.com/abp2024/motions/
+
+NEADC (Northeast Asian Debating Championship)
+	2024 (Kumamoto)	https://neadc2024.calicotab.com/neadc2024/motions/
+
+China BP / NHSDLC BP Open
+	2024	https://thuiv2024.calicotab.com/nhsdlcbpo2024/motions/
+
+Osaka IV
+	2024	https://osakaiv2024.calicotab.com/_/motions/
+
+Singapore Debate Open (SDO)
+	2024	https://sdo2024.calicotab.com/sdo2024/motions/
+
+Philippine Debate Open (PDO)
+	2024	https://philippinedebateopen.calicotab.com/pdo2024/motions/
+
+========================================
+GENERAL MOTION DATABASES (for cross-reference)
+========================================
+
+HelloMotions (debate motion search engine)
+	https://hellomotions.com/
+	https://hellomotions.com/search
+	Note: Site was returning HTTP 500 errors as of Feb 2026
+
+DebateData.io (world's largest debate motions database)
+	https://debatedata.io/
+
+Debate Motions Headquarters
+	https://debate-motions.info/
+
+BEST Foundation Archive (Bulgarian debate motions archive)
+	https://bestfoundation.bg/debate-motions-archive
+
+iDebate.net
+	https://idebate.net/
+
+Competitive Debate Wiki
+	https://www.competitivedebate.wiki/
+
+========================================
+TAB PLATFORMS (where tournaments host results)
+========================================
+
+Calicotab	https://calicotab.com/
+Edudrift	https://edudrift.calicotab.com/
+AU-Tab	https://au-tab.app/
+
+========================================
+NOTES
+========================================
+
+- Motions were collected from official tournament tab sites where available
+- Info slides and statistics were included where published
+- Some tournaments publish motions without detailed statistics
+- For tournaments using the Asian Parliamentary format, 3 motions per round are offered (teams select via motion ranking)
+- For tournaments using British Parliamentary format, a single motion per round is used
